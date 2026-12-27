@@ -10,7 +10,7 @@
   "author": "",
   "license": "GPLv2",
   "dependencies": {
-    "axios": "^0.15.3",
+    "axios": "^1.23.0",
     "babel-core": "^6.21",
     "babel-loader": "^6.2",
     "babel-polyfill": "^6.23",
@@ -19,7 +19,7 @@
     "babel-preset-stage-2": "^6.18",
     "css-loader": "^0.26",
     "extract-text-webpack-plugin": "^1.0",
-    "node-sass": "^4.3",
+    "node-sass": "^9.0",
     "postcss-loader": "^1.2",
     "react": "^15.4",
     "react-addons-css-transition-group": "^15.4",
